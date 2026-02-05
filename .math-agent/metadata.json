@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-02-05T21:34:41.757Z",
+  "generator": "scibook-math-agent",
+  "version": "1.0.0",
+  "topic": "What are the precise convergence rates and behavior of the double descent phenomenon when measured in Wasserstein distance?",
+  "title": "Sharp Convergence Rates for Double Descent in Wasserstein Distance",
+  "tags": [
+    "probability",
+    "statistics",
+    "optimization",
+    "machine-learning",
+    "measure-theory"
+  ]
+}
